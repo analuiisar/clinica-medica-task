@@ -7,11 +7,11 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { VexModule } from '../@vex/vex.module';
 import { HttpClientModule } from '@angular/common/http';
 import { CustomLayoutModule } from './custom-layout/custom-layout.module';
-import { CadastroClientesComponent } from './cadastro-clientes/cadastro-clientes.component';
-import { ListaMedicosComponent } from './lista-medicos/lista-medicos.component';
+import { ClientesComponent } from './clientes/clientes.component';
+import { MedicosComponent } from './medicos/medicos.component';
 
 @NgModule({
-  declarations: [AppComponent, CadastroClientesComponent, ListaMedicosComponent],
+  declarations: [AppComponent, ClientesComponent, MedicosComponent],
   imports: [
     BrowserModule,
     AppRoutingModule,
