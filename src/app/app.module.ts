@@ -8,9 +8,10 @@ import { VexModule } from '../@vex/vex.module';
 import { HttpClientModule } from '@angular/common/http';
 import { CustomLayoutModule } from './custom-layout/custom-layout.module';
 import { CadastroClientesComponent } from './cadastro-clientes/cadastro-clientes.component';
+import { ListaMedicosComponent } from './lista-medicos/lista-medicos.component';
 
 @NgModule({
-  declarations: [AppComponent, CadastroClientesComponent],
+  declarations: [AppComponent, CadastroClientesComponent, ListaMedicosComponent],
   imports: [
     BrowserModule,
     AppRoutingModule,
